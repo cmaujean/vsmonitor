@@ -1,0 +1,10 @@
+# Build output
+vsmonitor
+vsmonitor.exe
+dist/
+
+# Local configuration and runtime state — the config file holds the bot token
+config.json
+servers.json
+servers.json.tmp
+*.log
